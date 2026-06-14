@@ -1,0 +1,131 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ayat ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+overflow:hidden;
+background:linear-gradient(135deg,#ff4e8a,#ff8fb1);
+}
+
+.page{
+height:100vh;
+width:100%;
+display:none;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.active{
+display:flex;
+flex-direction:column;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:20px;
+max-width:700px;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+h1{
+margin-bottom:20px;
+}
+
+p{
+font-size:1.2rem;
+line-height:1.8;
+}
+
+button{
+margin-top:25px;
+padding:12px 30px;
+border:none;
+border-radius:25px;
+background:white;
+color:#ff4e8a;
+font-size:1rem;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="page active" id="page1">
+<div class="card">
+<h1>For Ayat ❤️</h1>
+
+<p>✨ Your smile turns ordinary moments into beautiful memories.</p>
+<p>✨ Some people are pretty, but you have a beauty that stays in the heart.</p>
+<p>✨ Every time I see your name, my day somehow feels brighter.</p>
+
+<button onclick="nextPage(2)">Next ➜</button>
+</div>
+</div>
+
+<div class="page" id="page2">
+<div class="card">
+<h1>Dear Ayat 🌹</h1>
+
+<p>
+Ayat, there is something truly special about you. It's not only your beauty,
+but the way you make everything around you feel warmer and happier.
+You have a charm that is impossible to ignore and a smile that can brighten
+even the dullest day. The more I get to know you, the more I admire how kind,
+sweet, and wonderful you are. You have a way of staying on someone's mind,
+and honestly, that's exactly what you do to me.
+</p>
+
+<button onclick="nextPage(3)">Next ➜</button>
+</div>
+</div>
+
+<div class="page" id="page3">
+<div class="card">
+<h1>Three Things About You ❤️</h1>
+
+<p>🌹 Your smile is effortlessly beautiful.</p>
+<p>🌹 Your personality makes you even more attractive.</p>
+<p>🌹 You have the kind of presence that people remember.</p>
+
+<h2 style="margin-top:20px;">
+"Among thousands of stars, you are the one that catches every eye."
+</h2>
+</div>
+</div>
+
+<script>
+function nextPage(page){
+document.querySelectorAll('.page').forEach(p=>{
+p.classList.remove('active');
+});
+document.getElementById('page'+page).classList.add('active');
+}
+</script>
+
+</body>
+</html>
+```
